@@ -35,3 +35,19 @@ Dataset contains 607 Data Science job records with information about:
 
 ## Conclusion
 This project provides insights into the Data Science job market and helps understand salary trends and career opportunities.
+
+## Machine Learning Model
+
+A Random Forest Regression model was developed to predict Data Science job salaries.
+
+### Model Used
+- Random Forest Regressor
+
+### Model Performance
+
+- Mean Absolute Error: 3371.20
+- R2 Score: 0.9902 (99% Accuracy)
+
+### Model File
+Saved trained model:
+- salary_prediction_model.pkl
