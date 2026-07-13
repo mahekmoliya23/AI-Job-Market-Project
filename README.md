@@ -50,4 +50,24 @@ A Random Forest Regression model was developed to predict Data Science job salar
 
 ### Model File
 Saved trained model:
-- salary_prediction_model.pkl
+- salary_prediction_model.pkl   
+
+## Streamlit Web Application
+
+A user-friendly web application was created using Streamlit to predict Data Science job salaries.
+
+### Features
+- User input based salary prediction
+- Machine Learning model integration
+- Interactive web interface
+- Real-time salary estimation
+
+### How to Run Application
+
+Install Streamlit:
+
+pip install streamlit
+
+Run app:
+
+streamlit run app.py
